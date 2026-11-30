@@ -1,32 +1,17 @@
 {
-  "name": "marcusnirgi",
-  "private": true,
-  "version": "0.0.0",
+  "name": "marcusnirgi.github.io",
   "type": "module",
+  "version": "1.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "lint": "oxlint",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
-    "@chakra-ui/react": "^3.37.0",
-    "@emotion/react": "^11.14.0",
-    "@fontsource-variable/inter": "^5.3.0",
-    "astro": "^7.4.12",
-    "next-themes": "^0.4.6",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-icons": "^5.7.0"
-  },
-  "devDependencies": {
-    "@astrojs/check": "^0.9.12",
-    "@chakra-ui/cli": "^3.37.0",
-    "@types/node": "^24.13.3",
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
-    "oxlint": "^1.79.0",
-    "typescript": "~6.0.2"
+    "astro": "^7.4.13"
   }
 }

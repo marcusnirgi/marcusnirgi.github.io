@@ -20,12 +20,12 @@ That mindset shows through everywhere in the language design.
 
 ## Why Odin Clicked for Me
 
-Even after only using it for a short time, several things stood out:
+Even after using it for only a short time, several things stood out:
 
 - **It is easy to pick up and respects the developer.** The language does not try to outsmart you or hide what it is doing behind layers of abstraction.
 - **First-class C interop.** Calling into C code or using existing C libraries feels natural and painless.
 - **The vendor library collection.** Odin comes with a rich set of libraries bundled right in its vendor package, including Raylib, SDL3, Box2D, Box3D, Lua, Vulkan, DirectX, and X11. You get high-quality tools without hunting down third-party bindings.
-- **Pragmatic memory management.** Memory is manual, but it is simple and transparent. For my project sourcelib, where I need to parse and serialize entire documents, having built-in support for arena/temporary allocators makes memory handling clean and fast without leaks.
+- **Pragmatic memory management.** Memory is manual, but it is simple and transparent. For my project SourceLib, where I need to parse and serialize entire documents, having built-in support for arena and temporary allocators makes memory handling clean and fast without leaks.
 - **No package manager.** Coming from web development and high-level scripting, I used to rely on package managers constantly. Over time, I have realized the negative toll they take on modern software. You pull in huge dependency trees for small problems, fight tooling issues completely unrelated to your project, and end up making compromises just to keep third-party packages happy. Not having a package manager encourages you to understand your code and keep your dependencies lean.
 
 ## The Community and Creator

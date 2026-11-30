@@ -1,0 +1,68 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const pageTitle = title === "Marcus" ? title : `${title} | Marcus`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const currentSection = `/${Astro.url.pathname.split("/")[1] ?? ""}`;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/bunny_head.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <title>{pageTitle}</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="/">
+          <picture>
+            <source media="(max-width: 640px)" srcset="/bunny_head.svg" />
+            <img src="/logo.svg" alt="Home" />
+          </picture>
+        </a>
+        <div>
+          <a
+            href="/blog"
+            aria-current={currentSection === "/blog" ? "page" : undefined}
+          >
+            blog
+          </a>
+          <a
+            href="/projects"
+            aria-current={currentSection === "/projects" ? "page" : undefined}
+          >
+            projects
+          </a>
+          <a
+            href="/contact"
+            aria-current={currentSection === "/contact" ? "page" : undefined}
+          >
+            contact
+          </a>
+        </div>
+      </nav>
+    </header>
+    <slot />
+    <footer class="site-footer">
+      &copy; {new Date().getFullYear()} Marcus Nirgi &lt;3
+    </footer>
+  </body>
+</html>

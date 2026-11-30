@@ -1,0 +1,35 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { formatDate } from "../../utils/format-date";
+
+const posts = (await getCollection("blog")).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+---
+
+<BaseLayout
+  title="Blog"
+  description="Thoughts on programming, Linux, and the tools I build with."
+>
+  <main class="page">
+    <header class="page-header">
+      <h1>Blog</h1>
+    </header>
+    <ul class="entry-list">
+      {
+        posts.map((post) => (
+          <li>
+            <a class="entry" href={`/blog/${post.id}/`}>
+              <time class="meta" datetime={post.data.pubDate.toISOString()}>
+                {formatDate(post.data.pubDate)}
+              </time>
+              <h2>{post.data.title}</h2>
+              <p class="muted">{post.data.description}</p>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </main>
+</BaseLayout>

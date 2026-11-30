@@ -4,9 +4,9 @@ description: "Some insight into what I think of AI in software development."
 pubDate: 2026-11-19
 ---
 
-Ever since OpenAI released ChatGPT, AI has been developing rapidly, and one of the biggest use cases for this has been in coding. At first, it started off as autocomplete extensions for VS Code, but over the years it has quickly evolved into standalone tools working on massive codebases autonomously.
+Ever since OpenAI released ChatGPT, AI has been developing rapidly, and one of the biggest use cases for it has been coding. At first, it was just autocomplete extensions for VS Code, but over the years it has quickly evolved into standalone tools working on massive codebases autonomously.
 
-These days you can open up whatever harness you want, whether that is Antigravity, OpenCode, Claude Code, or DeepSeek, and ask for the following:
+These days, you can open up whatever harness you want, whether that is Antigravity, OpenCode, Claude Code, or DeepSeek, and ask for the following:
 
 > "Make me an app to manage my staff, make no mistakes."
 
@@ -18,7 +18,7 @@ You will get your app, but you will pay for it in three different ways:
 
 I have fallen victim to this too. I have paid in all three ways to some extent, but the one thing keeping me grounded is my passion to understand it all rather than write desperate "get rich quick" products using what people my age call "vibe coding."
 
-What is worse is that older generations and more naive, less technical heads of companies feel the need to take advantage of it. Paying 1,000 EUR a month for an LLM subscription is cheaper than paying an engineer, right? At first glance, that is absolutely the case! But what happens when something catastrophic happens to the product as a result of piling up technical debt and over-abstraction, alongside a lack of understanding from engineers whose skills have deteriorated? The company pays the ultimate price, and its customers will no longer be able to rely on them.
+What is worse is that older generations and more naive, less technical heads of companies feel the need to take advantage of it. Paying €1,000 a month for an LLM subscription is cheaper than paying an engineer, right? At first glance, that is absolutely the case! But what happens when something catastrophic happens to the product as a result of piling up technical debt and over-abstraction, alongside a lack of understanding from engineers whose skills have deteriorated? The company pays the ultimate price, and its customers will no longer be able to rely on them.
 
 Humans seek solutions from other humans: it gives a sense of assurance, responsibility, and a promise of quality.
 
